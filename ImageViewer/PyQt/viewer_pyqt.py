@@ -3,6 +3,9 @@
 # Requires: PyQt5, Pillow (PIL) optional for some formats
 # pip install PyQt5 Pillow
 
+# to maker installer (.exe)
+# pyinstaller --onefile --windowed viewer_pyqt.py
+
 import sys
 import os
 import glob
